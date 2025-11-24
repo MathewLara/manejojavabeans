@@ -2,11 +2,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>JSP - Hello World</title>
+    <title>Manejo de JavaBeans</title>
 </head>
 <body>
-<h1><%= "Hello World!" %></h1>
-<br/>
-<a href="hello-servlet">Hello Servlet</a>
+<h1>Manejo de JavaBeans</h1>
+<br>
+<a href="setter.jsp">Seteamos los parametros</a>
+<br>
+<a href="getter.jsp">Obtenemos los parametros</a>
 </body>
 </html>
